@@ -35,7 +35,13 @@ public class UserController {
 
         User savedUser = userService.save(user);
 
-        String ipAddress = request.getRemoteAddr();
+        String ipAddress = request.getHeader("CF-Connecting-IP");
+
+        if (ipAddress == null || ipAddress.isBlank()) {
+            ipAddress = request.getRemoteAddr();
+        }
+
+        System.out.println("Visitor IP: " + ipAddress);
 
         loginActivityService.recordLogin(
                 savedUser.getUserId(),
