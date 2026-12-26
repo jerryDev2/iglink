@@ -3,7 +3,7 @@ package com.example.demo.service;
 
 import com.example.demo.entity.LoginActivity;
 import com.example.demo.repository.LoginActivityRepository;
-import com.fasterxml.jackson.databind.JsonNode;
+import tools.jackson.databind.JsonNode;
 import org.springframework.stereotype.Service;
 import org.springframework.web.client.RestClient;
 import java.time.LocalDateTime;
@@ -46,15 +46,15 @@ public class LoginActivityService {
                         response.path("success").asBoolean()) {
 
                     activity.setCountry(
-                            response.path("country").asText(null)
+                            response.path("country").asString(null)
                     );
 
                     activity.setState(
-                            response.path("region").asText(null)
+                            response.path("region").asString(null)
                     );
 
                     activity.setCity(
-                            response.path("city").asText(null)
+                            response.path("city").asString(null)
                     );
 
 
