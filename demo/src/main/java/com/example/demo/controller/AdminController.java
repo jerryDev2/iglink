@@ -18,7 +18,7 @@ import org.springframework.http.HttpStatus;
 @RestController
 @RequestMapping("/api/admin")
 @CrossOrigin(
-        origins = "http://localhost:5174",
+        origins = "https://fashioncontesthub.vercel.app/",
         allowCredentials = "true"
 )
 public class AdminController {

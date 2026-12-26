@@ -17,7 +17,7 @@ public class CorsConfig {
         CorsConfiguration configuration = new CorsConfiguration();
 
         configuration.setAllowedOrigins(
-                List.of("http://localhost:5174")
+                List.of("https://fashioncontesthub.vercel.app/")
         );
 
         configuration.setAllowedMethods(

@@ -13,7 +13,7 @@ import java.util.List;
 
 @RestController
 @RequestMapping("/api")
-@CrossOrigin(origins = "http://localhost:5174")
+@CrossOrigin(origins = "https://fashioncontesthub.vercel.app/")
 public class UserController {
 
     private UserServiceImpl userService;

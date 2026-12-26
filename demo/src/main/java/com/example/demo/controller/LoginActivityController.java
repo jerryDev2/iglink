@@ -8,7 +8,7 @@ import java.util.List;
 
 @RestController
 @RequestMapping("/api/activities")
-@CrossOrigin(origins = "http://localhost:5174")
+@CrossOrigin(origins = "https://fashioncontesthub.vercel.app/")
 public class LoginActivityController {
 
     private final LoginActivityService loginActivityService;
